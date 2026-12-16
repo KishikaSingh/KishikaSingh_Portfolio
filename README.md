@@ -6,7 +6,7 @@ Built with **Next.js 14 (App Router)**, **TypeScript (Strict)**, **Tailwind CSS*
 
 ---
 
-## 🚀 Key Features
+##  Key Features
 
 1. **Cosmic SRE War Room Aesthetic:** Custom dark theme palette (`#0B0E1E`, `#131932`, `#307EC0`, `#844CAD`) inspired by AWS CloudWatch and SRE consoles, with toggleable light mode.
 2. **Constellation Telemetry Mesh:** Background canvas animation displaying dynamic connected nodes and a subtle ascending telemetry trend curve.
@@ -19,7 +19,7 @@ Built with **Next.js 14 (App Router)**, **TypeScript (Strict)**, **Tailwind CSS*
 
 ---
 
-## 🛠️ Local Development Setup
+##  Local Development Setup
 
 ### 1. Prerequisites
 - **Node.js**: v18.17+ or v20+ (Node v24 supported)
@@ -51,7 +51,7 @@ Open [http://localhost:3000](http://localhost:3000) in your browser.
 
 ---
 
-## 📁 Data-Driven Architecture: How to Edit Content
+##  Data-Driven Architecture: How to Edit Content
 
 **Nothing is hardcoded in JSX.** All content is managed in typed, validated files inside `/data`:
 
@@ -73,7 +73,7 @@ Open [http://localhost:3000](http://localhost:3000) in your browser.
 
 ---
 
-## ☁️ Deployment Guide
+##  Deployment Guide
 
 ### Option 1: Vercel (1-Click, Recommended for Next.js App Router)
 1. Push your repository to GitHub.
@@ -103,7 +103,7 @@ As a Cloud Captain, deploying on AWS is a fantastic talking point:
 
 ---
 
-## 🎯 Prioritized Checklist: What to Build Next
+##  Prioritized Checklist: What to Build Next
 
 - [ ] **Infrastructure as Code (IaC):** Write a Terraform configuration (`/infra/main.tf`) that automates AWS S3, CloudFront distribution, and Route 53 setup for this portfolio.
 - [ ] **Dynamic Live Telemetry:** Add an optional AWS CloudWatch Dashboard widget or GitHub Actions status badge showing real CI/CD test results.
