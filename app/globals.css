@@ -1,0 +1,74 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Mysterious Deep Obsidian Black */
+  --cosmic-bg: #070908;
+  --cosmic-surface: #0E1210;
+  --cosmic-raised: #151A18;
+  --cosmic-border: rgba(255, 255, 255, 0.08);
+  --cosmic-border-hover: rgba(251, 255, 40, 0.35);
+  --cosmic-text: #FFFFFF;
+  --cosmic-muted: #8E9995;
+  --cosmic-primary: #FBFF28; /* Electric Neon Yellow */
+  --cosmic-secondary: #4CADFF; /* Electric Sky Blue */
+  --cosmic-accent: #FFC026; /* Warm Gold */
+  --cosmic-glow: #4CADFF;
+  --cosmic-success: #22C55E;
+  --cosmic-warning: #FFC026;
+  --cosmic-error: #F43F5E;
+}
+
+[data-theme="light"] {
+  --cosmic-bg: #F8F9FA;
+  --cosmic-surface: #FFFFFF;
+  --cosmic-raised: #F1F3F5;
+  --cosmic-border: #E5E7EB;
+  --cosmic-border-hover: #101312;
+  --cosmic-text: #101312;
+  --cosmic-muted: #6B7280;
+  --cosmic-primary: #101312;
+  --cosmic-secondary: #0284C7;
+  --cosmic-accent: #D97706;
+  --cosmic-glow: #0284C7;
+  --cosmic-success: #16A34A;
+  --cosmic-warning: #D97706;
+  --cosmic-error: #E11D48;
+}
+
+body {
+  background-color: var(--cosmic-bg);
+  color: var(--cosmic-text);
+  font-family: var(--font-urbanist), 'Urbanist', -apple-system, BlinkMacSystemFont, sans-serif;
+  overflow-x: hidden;
+  transition: background-color 0.3s ease, color 0.3s ease;
+  letter-spacing: -0.01em;
+}
+
+/* Custom Minimal Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.12);
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--cosmic-primary);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, ::before, ::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
